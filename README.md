@@ -2,8 +2,6 @@
 
 <img src="./banner.jpeg" width="100%">
 
-# 👋 Hi, I'm Harsha Marishetty
-
 ### AI & Data Science Student | Aspiring Data Analyst | ML Enthusiast
 
 **Python • SQL • Power BI • Excel • Machine Learning**
@@ -24,3 +22,32 @@ I'm a B.Tech student specializing in **Artificial Intelligence & Data Science**,
 - 🐍 Python | SQL | Power BI | Excel
 - 🚀 Building projects and learning continuously
 - 💼 Open to internships and entry-level opportunities
+
+## 🚀 Featured Projects
+
+### 🤖 AI Data Analyst Assistant
+AI-powered application for analyzing datasets and generating insights.
+
+**Python • Pandas • Streamlit • AI**
+
+### 🎬 Movie Recommendation System
+Recommendation system using machine learning and recommendation techniques.
+
+**Python • Pandas • Scikit-Learn**
+
+### 📈 Sales Forecasting ML
+Machine learning project for analyzing historical sales and forecasting future sales.
+
+**Python • Pandas • Scikit-Learn**
+
+### 🍽️ Restaurant Data Analysis
+Data analysis and visualization project for extracting insights from restaurant data.
+
+**Python • Pandas • NumPy • Power BI**
+
+---
+## 🔗 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/marishetty-harshavardhan-a4a822293)
+
+[GitHub](https://github.com/harshamarishetty02-max)
