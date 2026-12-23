@@ -2,9 +2,9 @@
 
 <img src="./banner.jpeg" width="100%">
 
-### AI & Data Science Student | Aspiring Data Analyst | ML Enthusiast
+### AI & Data Science Student | Data Analyst & AI Enthusiast | ML Enthusiast
 
-**Python • SQL • Power BI • Excel • Machine Learning**
+**Python • SQL • Power BI • Excel • Machine Learning • AI**
 
 Building practical projects in **Data Analytics, Machine Learning & AI** 🚀
 
